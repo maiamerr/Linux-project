@@ -1,0 +1,18 @@
+# Backup archives
+/backup/*.tar.gz
+
+# Restore test files
+/restore_test/
+
+# Compiled C program
+/programs/c/main
+
+# Compiled C++ program
+/programs/cpp/main
+
+# Compiled Java files
+/programs/java/*.class
+
+# Python cache
+__pycache__/
+*.pyc

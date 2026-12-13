@@ -1,0 +1,32 @@
+========== SYSTEM INFORMATION REPORT ==========
+
+1. Current User:
+mai
+
+2. Current Date and Time:
+Sun Dec 13 08:00:59 EET 2026
+
+3. Hostname:
+DESKTOP-RU8347J
+
+4. Current Directory:
+/home/mai/linux_project
+
+5. Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  2.3G  954G   1% /
+
+6. Memory Information:
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       700Mi        14Gi       4.2Mi       562Mi        14Gi
+Swap:          4.0Gi          0B       4.0Gi
+
+7. Running Processes:
+    PID COMMAND         %CPU %MEM
+   7827 bash             0.0  0.0
+   7801 systemd          0.0  0.0
+   7803 (sd-pam)         0.0  0.0
+   9648 bash             0.0  0.0
+   9662 bash             0.0  0.0
+
+========== REPORT COMPLETED ==========

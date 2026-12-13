@@ -1,0 +1,19 @@
+========== USER INFORMATION ==========
+Current User:
+mai
+
+User ID and Groups:
+uid=1000(mai) gid=1000(mai) groups=1000(mai),27(sudo),100(users)
+
+Group Membership:
+mai sudo users
+projectteam:x:1001:mai
+
+========== FILE PERMISSIONS ==========
+Initial Permissions:
+-rw-rw-r-- (664) /home/mai/linux_project/permissions_demo/test_file.txt
+
+Updated Permissions:
+-rw-r----- (640) /home/mai/linux_project/permissions_demo/test_file.txt
+
+========== COMPLETED ==========

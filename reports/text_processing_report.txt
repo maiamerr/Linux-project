@@ -1,0 +1,43 @@
+1. First three lines:
+INFO Application started
+ERROR Disk space low
+INFO User logged in
+
+2. Last three lines:
+INFO Backup completed
+WARNING High memory usage
+ERROR Network timeout
+
+3. Search for ERROR:
+2:ERROR Disk space low
+5:ERROR Disk space low
+8:ERROR Network timeout
+
+4. Count ERROR lines:
+3
+
+5. Sort and count repeated lines:
+      2 ERROR Disk space low
+      1 ERROR Network timeout
+      1 INFO Application started
+      1 INFO Backup completed
+      1 INFO User logged in
+      2 WARNING High memory usage
+
+6. Count lines, words and bytes:
+  8  29 183 /home/mai/linux_project/text_processing_demo/sample.log
+
+7. Find all TXT files:
+/home/mai/linux_project/file_demo/archive/file1_copy.txt
+/home/mai/linux_project/file_demo/file1.txt
+/home/mai/linux_project/file_demo/file2.txt
+/home/mai/linux_project/file_demo/fruits.txt
+/home/mai/linux_project/file_demo/readme.txt
+/home/mai/linux_project/file_management_demo/archive/moved_20261213_074119_9334.txt
+/home/mai/linux_project/file_management_demo/copies/sample_copy_20261213_074119_9334.txt
+/home/mai/linux_project/file_management_demo/input/renamed_20261213_074119_9334.txt
+/home/mai/linux_project/file_management_demo/input/sample_20261213_074119_9334.txt
+/home/mai/linux_project/reports/text_processing_report.txt
+
+8. Count TXT files:
+10
