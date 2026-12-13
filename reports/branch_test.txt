@@ -1,2 +1,4 @@
 This file was edited in main branch.
-Testing merge conflict: version from main.
+This file was edited in conflict-branch.
+
+Merge conflict resolved successfully.
