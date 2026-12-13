@@ -1,2 +1,2 @@
-This file was created in the feature-update branch.
-Testing Git branching and merging.
+This file was edited in main branch.
+Testing merge conflict: version from main.
